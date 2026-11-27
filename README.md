@@ -180,12 +180,12 @@ There one project in progress and will be added here when it's published:
 ## 🔍 Find projects by technology
 
 **Languages**
-- Python: Netflix/Wikipedia, NYC Restaurants, Customer Churn, NYC Traffic
+- Python: Netflix/Wikipedia, NYC Restaurants, Customer Churn, NYC Traffic, Supply Chain Resilience
 - R: Industrial Proximity ($10K), NYC 311, SFFA, Time Use, Migration, Olympics
 - SQL: Netflix/Wikipedia, NYC Traffic
 
 **BI & Visualization**
-- Tableau: Netflix/Wikipedia
+- Tableau: Netflix/Wikipedia, Supply Chain Resilience
 - Looker Studio: NYC Traffic
 - ggplot2 / Quarto: Industrial Proximity ($10K), NYC Restaurants, Olympics, NYC 311, Time Use
 
@@ -203,13 +203,15 @@ There one project in progress and will be added here when it's published:
 - Wilcoxon Rank-Sum Test: Industrial Proximity ($10K)
 - Survey Weighting: Time Use
 - Spatial Analysis (sf, QGIS): Industrial Proximity ($10K), NYC 311
+- Lag Correlation: Supply Chain Resilience
 
 **Data Engineering**
-- Socrata API: Industrial Proximity ($10K), NYC Traffic
+- Socrata API: Industrial Proximity ($10K), NYC Traffic, Supply Chain Resilience
 - Web Scraping (rvest): Olympics
 - Wikidata / Wikipedia API: Netflix/Wikipedia
 - World Bank API: Olympics
 - Kimball Star Schema: NYC Traffic
+- Census API: Supply Chain Resilience
 
 ---
 
