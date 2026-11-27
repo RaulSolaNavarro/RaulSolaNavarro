@@ -52,6 +52,15 @@
 
 ### 🚚 Supply Chain & Logistics
 
+#### 📌 [Global Supply Chain Resilience: Are we in a disruption?](https://raulsolanavarro.github.io/cis9655-supply-chain/)
+**Business question:** When a major disruption hits, which US import lanes and ports hold up, and does the type of disruption decide the answer?
+
+Combines three public sources across four disruptions since 2021 (West Coast port congestion, the Panama Canal drought, Red Sea rerouting, and renewed 2026 pressure): the NY Fed's Global Supply Chain Pressure Index, Census imports from China by port of unlading, and BTS port indicators for 9 major US ports. The disruption type decided which lane held up. Port congestion pushed cargo east: the East and Gulf Coast share of China imports rose 8.4 points as 103 ships waited off LA-Long Beach. Canal and Suez shocks pulled it slightly back west, with no port backlog and almost no movement in the global index. 2026 fits neither pattern. Pressure is at its highest since 2022, but ports are near record-low backlogs and import volumes are flat while the Shanghai-LA freight rate tripled, which points to an upstream cost shock rather than congestion at US docks. The analysis also tests a leading indicator: the freight rate six months earlier correlates with lane share at r = 0.48 overall, but that comes from one episode (0.82 through 2022, 0.09 after). Delivered as a Tableau Public Story with a reveal.js intro deck. Part of a four-person team project. ([Tableau Story](https://public.tableau.com/views/SupplyChainResilience-Team/Story) · [Code](https://github.com/RaulSolaNavarro/cis9655-supply-chain))
+
+`Python` · `pandas` · `matplotlib` · `Tableau` · `reveal.js` · `Census API` · `Socrata API` · `Time Series` · `Lag Correlation` · `Small Multiples` · `NY Fed GSCPI` · `BTS Freight Indicators`
+
+*CIS 9655 · Data Visualization · Fall 2026*
+
 #### 📌 [NYC Traffic & Road Infrastructure Analysis](https://raulsolanavarro.github.io/nyc-analytics-project-rjsn/)
 **Business question:** Does traffic volume drive infrastructure degradation, and does city response time vary by borough?
 
@@ -162,12 +171,9 @@ Builds survey-weighted time-use profiles from multiple years of American Time Us
 
 ## 🚧 In the pipeline
 
-Two more projects are in progress and will be added here when they're published:
+There one project in progress and will be added here when it's published:
 
 - ☀️ **Solar energy forecasting:** a time-series forecasting project on solar energy usage. *BUS 9430 · Business Analytics Project Management · Fall 2026*
-- 🌐 **Supply chain resilience:** a data visualization project on how global supply chains hold up under disruption. *CIS 9655 · Data Visualization · Fall 2026*
-
-Both will include a short, results-first version for non-technical readers alongside the technical write-up.
 
 ---
 
