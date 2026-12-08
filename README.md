@@ -50,6 +50,19 @@
 
 > 📝 **A note on audience:** most of the projects below are written for a technical audience, with the methods and code up front. I'm working on companion versions aimed at non-technical stakeholders (shorter, results first, built around the decision someone has to make). The first ones are in the pipeline below.
 
+### ⚡ Energy & Utilities
+
+#### 📌 [Tomorrow's Sun, Today's Plan: Forecasting Solar Power for California's Grid](https://github.com/RaulSolaNavarro/caiso-solar-forecast)
+**Business question:** Can a model built only on free public data forecast tomorrow's solar output as well as the grid operator's own forecast, and what is a smaller error worth?
+
+Builds an hourly day-ahead solar forecast for the California grid (CAISO) using only what is known by the 10 a.m. bid deadline the day before: 19 inputs from weather forecasts, sun position, and solar output from two or more days earlier. Compares six model types (straight-line models, a single tree, nearest neighbors, a random forest, and boosted trees) on four time-ordered validation blocks, then scores the winner once on 2,457 held-out daylight hours (April to October 2026). The random forest averages a 3.29% miss against 3.54% for CAISO's published forecast, a statistical tie because the 95% bootstrap range for the gap touches zero, and 66% lower than a simple "same as two days ago" guess. Backup power to cover 95 of 100 daylight hours is 2,260 MW against 3,700 MW for the simple guess (CAISO's own forecast needs 1,980 MW). At CAISO's average day-ahead price, each point of error is worth about $41M a year, which sizes the gap to the simple guess at about $260M a year. That is a size against a deliberately simple benchmark, not a savings promise. Five hypotheses with pass rules were saved before the test, and all five were supported. Limits: the test period has no winter, CAISO does better in spring, and the test dates had been scored once before for the first model, so the final test is a second look. Part of a five-person team project. ([Code](https://github.com/RaulSolaNavarro/caiso-solar-forecast) · [Deck (PDF)](https://github.com/RaulSolaNavarro/caiso-solar-forecast/blob/main/deck/capstone3/Capstone3_Deck_6min_round2.pdf) · [Models and results notebook](https://github.com/RaulSolaNavarro/caiso-solar-forecast/blob/main/notebooks/Capstone3_Models_and_Results.ipynb))
+
+`Python` · `pandas` · `scikit-learn` · `Random Forest` · `Ridge Regression` · `Time-Ordered Validation` · `Bootstrap Inference` · `Forecasting` · `EIA Grid Data` · `Open-Meteo API` · `CAISO Market Data` · `Google Colab` · `reveal.js`
+
+*BUS 9430 · Business Analytics Project Management · Fall 2026*
+
+---
+
 ### 🚚 Supply Chain & Logistics
 
 #### 📌 [Global Supply Chain Resilience: Are we in a disruption?](https://raulsolanavarro.github.io/cis9655-supply-chain/)
@@ -169,18 +182,10 @@ Builds survey-weighted time-use profiles from multiple years of American Time Us
 
 ---
 
-## 🚧 In the pipeline
-
-There one project in progress and will be added here when it's published:
-
-- ☀️ **Solar energy forecasting:** a time-series forecasting project on solar energy usage. *BUS 9430 · Business Analytics Project Management · Fall 2026*
-
----
-
 ## 🔍 Find projects by technology
 
 **Languages**
-- Python: Netflix/Wikipedia, NYC Restaurants, Customer Churn, NYC Traffic, Supply Chain Resilience
+- Python: Netflix/Wikipedia, NYC Restaurants, Customer Churn, NYC Traffic, Supply Chain Resilience, Solar Forecasting
 - R: Industrial Proximity ($10K), NYC 311, SFFA, Time Use, Migration, Olympics
 - SQL: Netflix/Wikipedia, NYC Traffic
 
@@ -204,6 +209,8 @@ There one project in progress and will be added here when it's published:
 - Survey Weighting: Time Use
 - Spatial Analysis (sf, QGIS): Industrial Proximity ($10K), NYC 311
 - Lag Correlation: Supply Chain Resilience
+- Random Forest & Ridge Regression: Solar Forecasting
+- Time-Ordered Validation: Solar Forecasting
 
 **Data Engineering**
 - Socrata API: Industrial Proximity ($10K), NYC Traffic, Supply Chain Resilience
@@ -212,6 +219,7 @@ There one project in progress and will be added here when it's published:
 - World Bank API: Olympics
 - Kimball Star Schema: NYC Traffic
 - Census API: Supply Chain Resilience
+- EIA grid data, Open-Meteo API: Solar Forecasting
 
 ---
 
