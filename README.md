@@ -37,12 +37,16 @@
 
 ---
 
-## 📈 GitHub stats
+## 📈 Skills at a glance
 
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats" />
-  <img src="./profile/top-langs.svg" alt="Top languages" />
-</p>
+| Category | Tools |
+|---|---|
+| **Languages** | Python · R · SQL |
+| **BI & Visualization** | Tableau · Looker Studio · Power BI · ggplot2 · Quarto |
+| **Cloud & Data Platforms** | BigQuery · Google Cloud Functions · dbt |
+| **Statistical & ML Methods** | Random Forest · Logistic Regression · Monte Carlo Simulation · Bootstrap Inference · OLS · Quantile Regression · Spatial Analysis · Survey Weighting |
+| **Data Engineering** | Socrata API · Census API · Wikidata API · Kimball Star Schema · Web Scraping |
+| **Enterprise Tools** | SAP · Excel · GitHub · dbdiagram |
 
 ---
 
